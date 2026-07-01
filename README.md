@@ -16,3 +16,4 @@
 ## 验收视频
 
 实验验收视频见 Release 附件：
+https://github.com/Mingshu-Ao/smart-robot-simulation/releases/tag/v1.0
